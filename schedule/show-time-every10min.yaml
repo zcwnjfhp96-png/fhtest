@@ -1,0 +1,7 @@
+job_id: show-time
+cron: "*/10 * * * *"
+timezone: Asia/Shanghai
+targets:
+  ids: [B01, B02, B03]
+params: {}
+

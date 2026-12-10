@@ -1,0 +1,7 @@
+command: [bash, run.sh]
+params: {}
+require:
+  os: linux
+  commands: [bash, date]
+timeout_seconds: 60
+

@@ -1,0 +1,7 @@
+job_id: show-machine-status
+cron: "0 9 * * 1-5"
+timezone: Asia/Shanghai
+targets:
+  ids: [B01, B02, B03]
+params: {}
+
