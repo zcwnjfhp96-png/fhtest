@@ -1,0 +1,7 @@
+command: [python3, -u, run.py]
+params: {}
+require:
+  os: linux
+  commands: [python3]
+timeout_seconds: 120
+retry: 0
