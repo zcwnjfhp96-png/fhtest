@@ -1,0 +1,6 @@
+command: [bash, run.sh]
+params: {}
+require:
+  os: linux
+  commands: [bash, curl]
+timeout_seconds: 60
